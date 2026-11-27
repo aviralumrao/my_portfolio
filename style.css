@@ -260,20 +260,72 @@ button:hover {
 /* ABOUT */
 #about {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-  min-height: 50vh;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+  gap: clamp(36px, 7vw, 100px);
+  margin-top: 72px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(15, 10, 9, 0.18);
 }
 
 .info-left {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 36px;
+  padding-top: 6px;
 }
+
+.info-left h1 {
+  margin-bottom: 12px;
+  color: var(--orange);
+  font-size: 1.1rem;
+}
+
+.info-left h3 {
+  max-width: 23ch;
+  font-size: clamp(1.65rem, 2.6vw, 2.35rem);
+  line-height: 1.3;
+}
+
+.info-left p {
+  max-width: 58ch;
+  color: #45413e;
+  line-height: 1.8;
+}
+
+.info-left p + p {
+  margin-top: 16px;
+}
+
 .info-right {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+}
+
+.info-right > h1 {
+  margin-bottom: 22px;
+  font-size: 1.8rem;
+}
+
+.info-right > div {
+  padding: 17px 0;
+  border-top: 1px solid rgba(15, 10, 9, 0.16);
+}
+
+.info-right h2 {
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.info-right h4,
+.info-right p {
+  color: #55504c;
+}
+
+.info-right p + p {
+  margin-top: 3px;
+  font-size: 0.92rem;
 }
 
 /* SKILLS */
@@ -695,7 +747,8 @@ footer {
 
   #about {
     grid-template-columns: 1fr;
-    gap: 48px;
+    gap: 40px;
+    margin-top: 56px;
   }
 
   .info-right {
