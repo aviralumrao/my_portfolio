@@ -88,8 +88,8 @@ section {
   font-weight: 600;
   text-align: center;
 }
-/* HEADER */
 
+/* HEADER */
 header {
   position: fixed;
   top: 0;
@@ -146,6 +146,24 @@ menu > a:hover {
   background-color: rgba(15, 10, 9, 0.1);
 }
 
+.header-cta {
+  font-size: 0.95rem;
+  padding: 10px 25px;
+  background-color: var(--black);
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.header-cta:hover {
+  transform: scale(1.05);
+}
+
 button {
   font-size: 0.95rem;
   padding: 10px 25px;
@@ -162,10 +180,9 @@ button:hover {
   transform: scale(1.05);
 }
 
-/* MAIN */
+
 
 /* HOME */
-
 #home {
   min-height: 100vh;
   max-height: 100vh;
@@ -241,7 +258,6 @@ button:hover {
 }
 
 /* ABOUT */
-
 #about {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -254,28 +270,6 @@ button:hover {
   flex-direction: column;
   justify-content: space-between;
 }
-.info-image {
-  display: flex;
-  flex-direction: column;
-  align-items: end;
-}
-
-.image-container {
-  background-color: aqua;
-  border-radius: 50% 50% 0px 0px;
-}
-
-.image-container > img {
-  object-fit: cover;
-  max-width: 100%;
-}
-
-.info-right {
-  display: flex;
-  flex-direction: column;
-  text-align: right;
-}
-
 .info-right {
   display: flex;
   flex-direction: column;
@@ -283,7 +277,6 @@ button:hover {
 }
 
 /* SKILLS */
-
 #skills {
   margin-top: 100px;
   padding: 40px;
@@ -353,7 +346,6 @@ button:hover {
 }
 
 /* PROJECTS */
-
 #projects {
   margin-top: 50px;
   text-align: center;
@@ -442,7 +434,6 @@ button:hover {
 }
 
 /* CONTACT */
-
 #contact {
   margin-top: 100px;
   text-align: center;
@@ -525,7 +516,6 @@ button:hover {
 }
 
 /* FOOTER */
-
 footer {
   background-color: var(--black);
   color: #ffffff;
@@ -667,13 +657,10 @@ footer {
     text-align: center;
   }
 
-  .header-menu > button {
+  .header-menu > a {
     display: block;
     width: 100%;
-  }
-
-  button {
-    padding: 8px 18px;
+    text-align: center;
   }
 
   #home > h2 {
@@ -725,32 +712,6 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .skills-heading {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 28px;
-  }
-
-  .skills-heading > div {
-    max-width: none;
-  }
-
-  .skills-heading > h1 {
-    order: -1;
-    align-self: flex-start;
-    font-size: 3rem;
-  }
-
-  .skillset {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .skillset > p {
-    text-align: left;
-  }
-
   .project-container {
     grid-template-columns: 1fr;
   }
@@ -770,6 +731,5 @@ footer {
 }
 
 #menu-toggle {
-      display: none;
-    }
-
+  display: none;
+}
